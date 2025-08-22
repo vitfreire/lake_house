@@ -1,0 +1,19 @@
+# Ignorar ambientes virtuais
+venv/
+.env/
+__pycache__/
+*.pyc
+
+# Dados e arquivos temporários
+*.parquet
+*.db
+*.sqlite
+*.log
+
+# Configurações do VSCode ou IDEs
+.vscode/
+.idea/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
